@@ -1,0 +1,35 @@
+{
+  "name": "anirudh-nayak-6679831b7",
+  "version": "1.0.0",
+  "description": "Interactive CLI Resume made of Node",
+  "main": "index.js",
+  "bin": {
+    "anirudh-nayak-6679831b7": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rudhn2001/interactive-resume-cli.git"
+  },
+  "keywords": [
+    "resume",
+    "cli",
+    "terminal",
+    "interactive",
+    "portfolio",
+    "node",
+    "anirudh-nayak"
+  ],
+  "author": "Anirudh Nayak",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rudhn2001/interactive-resume-cli/issues"
+  },
+  "homepage": "https://github.com/rudhn2001/interactive-resume-cli#readme",
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
