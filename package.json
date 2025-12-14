@@ -1,10 +1,10 @@
 {
-  "name": "anirudh-nayak-6679831b7",
+  "name": "@anirudh_nayak/resume-cli",
   "version": "1.0.0",
   "description": "Interactive CLI Resume made of Node",
   "main": "index.js",
   "bin": {
-    "anirudh-nayak-6679831b7": "./index.js"
+    "resume-cli": "./index.js"
   },
   "scripts": {
     "start": "node index.js",
